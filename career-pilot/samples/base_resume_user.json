@@ -1,0 +1,124 @@
+{
+  "resumeId": "resume_user_base_ats",
+  "resumeTitle": "Base ATS Resume - MBA Business Analytics",
+  "structuredProfile": {
+    "headline": "Data and Business Analyst (MBA in Business Analytics, CGPA 9.2)",
+    "summary": "Data and Business Analyst (MBA in Business Analytics, CGPA 9.2) with three remote analytics and automation internships, turning business requirements into BRD/FRD documents, KPI dashboards and automated reports using SQL, Python (Pandas), Power BI and Advanced Excel. Built a churn model (84% ROC-AUC) sizing $139K in monthly revenue at risk and cut manual reporting effort by 30%.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Power BI",
+      "DAX",
+      "Data Modelling",
+      "KPI Dashboards",
+      "Advanced Excel",
+      "Pivot Tables",
+      "Power Query",
+      "Data Cleaning",
+      "Data Visualization",
+      "Predictive Modelling",
+      "scikit-learn",
+      "Reporting Automation",
+      "Requirements Gathering",
+      "BRD/FRD",
+      "Stakeholder Analysis",
+      "Business Process Modelling",
+      "Root Cause Analysis",
+      "Process Improvement",
+      "KPI Tracking",
+      "MIS Reporting",
+      "Data Quality Checks",
+      "Technical Documentation",
+      "Jira",
+      "Agile",
+      "monday.com",
+      "Google Sheets",
+      "ChatGPT",
+      "Claude",
+      "Copilot",
+      "Gemini",
+      "Perplexity",
+      "Prompt Engineering",
+      "Workflow Automation",
+      "Output Validation",
+      "NLP",
+      "SQLite"
+    ],
+    "experience": [
+      {
+        "role": "Business Analysis Intern",
+        "company": "SmartED Innovations",
+        "location": "Karnataka, Remote",
+        "startDate": "Mar 2025",
+        "endDate": "Jul 2025",
+        "highlights": [
+          "Elicited reporting requirements from business and project teams through stakeholder analysis and business process modelling, documenting scope, KPIs and deliverables in BRD/FRD documents that aligned every team on delivery expectations and reporting priorities.",
+          "Consolidated multi-source data in Power BI and Excel to surface KPI trends, demand patterns and operational gaps, then built interactive KPI dashboards and automated recurring reports that gave stakeholders faster, decision-ready visibility into performance."
+        ]
+      },
+      {
+        "role": "Data & Automation Intern",
+        "company": "Callus Inc.",
+        "location": "South Korea, Remote",
+        "startDate": "Jun 2024",
+        "endDate": "Nov 2024",
+        "highlights": [
+          "Coordinated a three-member India–South Korea team, translating business requirements into tasks tracked in monday.com and achieving 100% milestone completion while keeping business and technical stakeholders aligned on priorities, status and delivery.",
+          "Built a Python (Pandas) automation that collected, cleaned, transformed and validated records from two sources (Excel and Google Sheets) to generate certificates and letters of recommendation, automating approximately 90% of the workflow from requirement to working tool."
+        ]
+      },
+      {
+        "role": "Business Process Automation Intern",
+        "company": "Neurosense",
+        "location": "Munich, Germany, Remote",
+        "startDate": "Apr 2024",
+        "endDate": "Jun 2024",
+        "highlights": [
+          "Identified a manual data-processing inefficiency and independently built a Python-based automated solution, from problem definition to working implementation, reducing repetitive manual effort for a remote international team.",
+          "Applied NLP-based analysis across three document formats (PDF, DOCX and HTML) to compare clauses and flag inconsistencies for compliance tracking, delivering structured, review-ready outputs that supported review and decision-making for international stakeholders."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Manipal Academy of Higher Education (Online)",
+        "degree": "MBA – Business Analytics",
+        "fieldOfStudy": "Business Analytics",
+        "graduationYear": "Dec 2027 (Expected)"
+      },
+      {
+        "institution": "East West College of Engineering",
+        "degree": "B.E. – Electronics & Communication Engineering",
+        "fieldOfStudy": "Electronics & Communication Engineering",
+        "graduationYear": "Jul 2025"
+      }
+    ],
+    "projects": [
+      {
+        "name": "Customer Churn Prediction & Revenue Risk",
+        "description": "Analysed 7,043 telecom customer records using SQL (SQLite) and Python (Pandas) to isolate churn drivers: 26.5% churn rate (1,869 customers lost), 15x churn gap between contract types (42.7% vs 2.8%) and $139K in monthly revenue at risk. Built a 3-page Power BI dashboard with 8 DAX measures and a Logistic Regression model (scikit-learn, 84% ROC-AUC) flagging 102 at-risk active customers and $8,280 in recoverable revenue.",
+        "technologies": ["Python", "SQL", "SQLite", "Pandas", "scikit-learn", "Power BI", "DAX"]
+      },
+      {
+        "name": "SurgeFlow – End-to-End Mobility Analytics",
+        "description": "Designed a star-schema data model and wrote SQL joins and aggregations over 10,000+ ride-hailing records, then used Python (Pandas) to clean data and identify 5 segment-level revenue trends, pricing variances and demand patterns. Developed Power BI dashboards reconciled against SQL outputs across 3 analytical dimensions.",
+        "technologies": ["SQL", "Python", "Pandas", "Power BI"]
+      },
+      {
+        "name": "Shipment & Revenue Analytics",
+        "description": "Built automated Power BI dashboards consolidating 21,000+ shipment records and $141M in shipment value across 3 global regions, tracking 4 KPIs (volume, cancellation, revenue and growth). Automated monthly recurring reporting workflows in Power BI, cutting manual reporting effort by 30%.",
+        "technologies": ["Power BI"]
+      }
+    ],
+    "certifications": [
+      "DigiPivot Program – co-created by Google, IIM Calcutta & Accenture LearnVantage (Ongoing)",
+      "Google AI Professional Certificate",
+      "Business Analysis Fundamentals (Microsoft/Coursera)",
+      "Agile with Atlassian Jira (Coursera)",
+      "Business Analytics (Simplilearn, May 2025)",
+      "Generative AI Fundamentals (GUVI x HCL Tech, Oct 2024)"
+    ]
+  }
+}

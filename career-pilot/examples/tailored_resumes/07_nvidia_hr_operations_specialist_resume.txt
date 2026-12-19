@@ -1,0 +1,37 @@
+Pune, Maharashtra  |  +91-9980117766  |  neha.hrops@example.com  |  linkedin
+
+**PROFESSIONAL SUMMARY**
+HR Operations Specialist (MBA in Human Resources, CGPA 8.8) with 4 years administering end-to-end employee lifecycle operations, Workday HRIS data integrity, benefits & compensation programs, and employee-relations advisory in global tech organizations. Maintained 99.6% HRIS audit accuracy across 2,400+ employee records and reduced policy-query turnaround time by 40% through standardized documentation and self-service reporting.
+
+**SKILLS**
+**HR Operations & Systems:** Workday (HRIS, Reporting, Business Processes) · Employee Lifecycle Management · Employee Data Auditing & Accuracy · Org Charts & Employee Directory · Standard HR Reports & Queries
+
+**Benefits, Policy & Compliance:** Benefits Administration · Compensation & Performance Programs · Personnel Policy & Handbook Upkeep · Legal & Statutory Compliance · Process Improvement & SOP Design
+
+**Advisory & Tools:** Employee Relations Advisory (Absence, Conduct, Grievances, Change) · Cross-Functional HR Support · Advanced MS Office (Excel Pivot Tables, PowerPoint, Word) · ServiceNow HRSD
+
+**EXPERIENCE**
+**HR Operations Specialist**  |  Vertex Semiconductor India  |  Pune, Hybrid                        Mar 2023 – Present
+•  Managed end-to-end employee lifecycle transactions, benefits enrollments, and compensation/performance administration for 2,400+ employees in Workday, maintaining 99.6% data audit accuracy ahead of quarterly internal compliance reviews.
+•  Delivered confidential HR advisory on absence, health accommodations, conduct, grievance matters, and organizational changes, while maintaining the employee handbook, org charts, and policy SOPs to cut ticket turnaround time by 40%.
+
+**HR Coordinator – People Operations**  |  Solstice Software Labs  |  Hyderabad, On-site                  Jun 2021 – Feb 2023
+•  Built recurring Workday and Excel HR metrics reports tracking headcount, attrition, onboarding completion, and benefits utilization for HR Business Partners and leadership reviews.
+•  Partnered with Legal and Payroll teams to audit statutory compliance documentation and streamline new-hire onboarding checklists, improving Day-1 readiness to 98%.
+
+**PROJECTS**
+**Workday Data Hygiene & Audit Framework**  |  Workday · Advanced Excel                                    Dec 2025
+•  Designed automated quarterly audit queries validating job profiles, manager hierarchies, compensation bands, and cost centers across 2,400+ active records, cutting manual reconciliation errors by 52%.
+
+**Policy & Employee Handbook Refresh**  |  MS Word · SharePoint · ServiceNow HRSD                          Jul 2025
+•  Updated 14 personnel policies covering hybrid work, leave, benefits, and grievance escalation into searchable quick-reference guides, lowering repetitive Tier-1 HR tickets by 31%.
+
+**Benefits Open-Enrollment Readiness Tracker**  |  Excel · PowerPoint                                      Mar 2025
+•  Coordinated enrollment communications, vendor SLA tracking, and executive status dashboards supporting 97% on-time employee benefits selection across India offices.
+
+**EDUCATION**
+**MBA – Human Resource Management**  |  Symbiosis Institute of Business Management  |  CGPA: 8.8  Jul 2019 – May 2021
+**BBA – Business Administration**  |  Christ University  |  CGPA: 8.5                               Jul 2016 – May 2019
+
+**CERTIFICATIONS**
+SHRM-CP · Workday HCM Fundamentals · HR Analytics & People Metrics (Coursera) · Employment Law & Compliance Foundations

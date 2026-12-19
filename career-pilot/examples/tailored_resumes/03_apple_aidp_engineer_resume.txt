@@ -1,0 +1,39 @@
+Austin, TX  |  +1-512-555-0194  |  karthik.aidp@example.com  |  linkedin  |  github
+
+**PROFESSIONAL SUMMARY**
+Data & Applied AI Engineer (M.S. Data Science; B.Tech CS, CGPA 9.0) with 5 years building petabyte-scale batch, near real-time, and streaming pipelines alongside production GenAI/RAG and agentic workflows using Python, SQL, Snowflake, Spark, Iceberg, Kafka, LangChain, and AWS. Shipped multi-agent enterprise analytics assistants serving 1,800+ internal users with 99.9% pipeline SLA reliability and 42% faster root-cause triage.
+
+**SKILLS**
+**Data Engineering & Lakehouse:** Python · SQL (Dimensional Modelling, Query Tuning) · Scala · Snowflake · Apache Spark · Apache Iceberg · Kafka · SingleStore · Batch & Real-Time Pipelines · Data Governance & Observability
+
+**GenAI & Agentic Systems:** RAG Pipelines · Embeddings & Vector Databases (pgvector, Pinecone) · Semantic Search · LangChain · LlamaIndex · Multi-Agent Tool Use & Memory · PyTorch · FastAPI
+
+**Cloud & Full-Stack:** AWS (S3, EMR, Glue, Bedrock, EKS) · React · Streamlit · Docker · Kubernetes · CI/CD · Monitoring (OpenTelemetry, Prometheus)
+
+**EXPERIENCE**
+**Senior Data & AI Platform Engineer**  |  CloudScale Retail Systems  |  Austin, TX (Hybrid)            Apr 2023 – Present
+•  Architected end-to-end batch and near real-time lakehouse pipelines using Spark, Apache Iceberg, Kafka, and Snowflake processing 60+ TB/day across Retail, Sales, and Finance domains with 99.9% SLA uptime.
+•  Built production multi-agent RAG workflows using Python, LangChain, LlamaIndex, FastAPI, and vector embeddings enabling 1,800+ internal analysts to query structured warehouse tables and unstructured policy docs, cutting ad-hoc SQL turnaround by 42%.
+
+**Data Engineer**  |  FinCore Technologies  |  Seattle, WA (On-site)                                           Jun 2021 – Mar 2023
+•  Designed dimensional data models and Python/Scala Spark ETL jobs migrating legacy relational warehouses to Snowflake on AWS, improving dashboard query latency by 55%.
+•  Implemented automated schema validation, lineage tracking, and alerting pipelines reducing downstream data-incident escalations by 38%.
+
+**PROJECTS**
+**Autonomous Warehouse Diagnostics Agent**  |  Python · LangGraph · FastAPI · React · Snowflake      Jan 2026
+•  Built a multi-agent workflow coordinating retrieval, anomaly detection, and tool-calling remediation checks over failed Spark/Snowflake jobs, surfacing verified root causes in a React internal dashboard.
+•  Added OpenTelemetry traces, evaluation harnesses, and role-based guardrails ensuring zero unauthorized table writes across staging tests.
+
+**Enterprise Semantic Search & RAG Portal**  |  LlamaIndex · PyTorch · Pinecone · FastAPI               Aug 2025
+•  Indexed 240,000+ internal runbooks, metric definitions, and SLA specs with hybrid BM25 + dense embeddings, lifting top-3 retrieval precision from 68% to 91%.
+•  Served real-time query APIs with FastAPI and Streamlit evaluation views tracking faithfulness, latency, and token cost per request.
+
+**Real-Time Event Ingestion Framework**  |  Kafka · Iceberg · Spark Structured Streaming · AWS           Feb 2025
+•  Built an idempotent Kafka-to-Iceberg streaming pipeline handling 45K events/sec with dead-letter handling, compaction jobs, and automated cost governance dashboards.
+
+**EDUCATION**
+**M.S. – Data Science**  |  University of Texas at Austin  |  GPA: 3.9                                         Aug 2019 – May 2021
+**B.Tech – Computer Science & Engineering**  |  Georgia Institute of Technology  |  GPA: 3.7                   Aug 2015 – May 2019
+
+**CERTIFICATIONS**
+AWS Certified Solutions Architect – Associate · AWS Certified Data Engineer – Associate · Databricks Certified Data Engineer Professional · DeepLearning.AI LangChain & Agentic Workflows

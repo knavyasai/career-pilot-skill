@@ -1,0 +1,37 @@
+New York, NY  |  +1-212-555-0148  |  maya.apm@example.com  |  linkedin  |  github
+
+**PROFESSIONAL SUMMARY**
+Associate Product Manager (B.S. Computer Science & Economics, GPA 3.8) with 2.2 years turning fintech discovery and partner requirements into shipped SaaS integrations, clear API/data-flow specs, and QA-verified releases. Owned 6 priority customer-data automation features lifting partner onboarding speed by 34% and reducing integration defect escalations by 28%.
+
+**SKILLS**
+**Product & Delivery:** Requirements Definition (PRD/Acceptance Criteria) · Roadmap Research & Prioritization · Feature Scoping & Edge-Case Mapping · QA & Release Ownership · Post-Release Adoption Review · Cross-Functional Delivery
+
+**Technical & Interface Specs:** API / Interface Specifications · Data Flow & Dependency Mapping · SaaS Customer Data & Automation · SQL (Joins, Aggregations, Cohort Queries) · Webhook & Integration Debugging
+
+**Analytics & Tools:** Advanced Excel (Financial Modeling, Pivot Tables) · Looker / Tableau / Power BI · Jira · Linear · Figma · Postman · Notion
+
+**EXPERIENCE**
+**Associate Product Manager**  |  LedgerLoop Financial Tech  |  New York, NY (On-site)                Jun 2024 – Present
+•  Led discovery and requirements definition for 6 B2B fintech automation integrations, writing interface specs, data-flow diagrams, and acceptance criteria with external banking partners and backend engineers.
+•  Owned scope trade-offs, blocker resolution, QA sign-off, and post-release adoption reviews across 14 partner accounts, accelerating average onboarding time by 34% and boosting feature activation to 78%.
+
+**Product & Implementation Analyst**  |  ClearLedger SaaS (Seed Stage)  |  New York, NY (Hybrid)    Jun 2023 – May 2024
+•  Partnered with engineers and customer operations to map linked-data dependencies and edge-case failure scenarios across CSV/API ingestion pipelines, cutting integration-related support tickets by 28%.
+•  Built weekly Excel and SQL adoption scorecards tracking workflow completion, drop-off points, and partner SLA health to guide quarterly roadmap prioritization.
+
+**PROJECTS**
+**Partner Reconciliation Spec & Sandbox**  |  SQL · Postman · Notion · Excel                                Jan 2026
+•  Authored a complete PRD, JSON payload contract, and edge-case matrix for multi-currency settlement reconciliation across 3 mock payment rails, validating idempotency and retry handling before sprint kickoff.
+•  Modeled expected support-ticket deflection and partner adoption ROI in Excel to justify Phase 1 scope decisions.
+
+**SaaS Onboarding Funnel Analysis**  |  SQL · Looker · Excel                                                Aug 2025
+•  Analyzed 12,000+ onboarding events via SQL cohort queries to pinpoint a 23% drop-off during webhook verification, driving a streamlined guided setup flow that recovered 11% activation.
+
+**Automated Fee-Tier Estimator**  |  Excel · SQL                                                             Mar 2025
+•  Built an interactive Excel/SQL pricing simulator evaluating partner transaction volumes and margin bands across 4 enterprise tiers for Sales and Product alignment.
+
+**EDUCATION**
+**B.S. – Computer Science & Economics**  |  New York University  |  GPA: 3.8                  Sep 2019 – May 2023
+
+**CERTIFICATIONS**
+Pragmatic Institute Foundations · SQL for Product Managers (Mode/Coursera) · Agile Product Ownership (Scrum.org PSPO I)

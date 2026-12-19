@@ -1,0 +1,38 @@
+Bengaluru, Karnataka  |  +91-9845011223  |  rohan.supplychain@example.com  |  linkedin  |  github
+
+**PROFESSIONAL SUMMARY**
+Supply Chain Analyst (B.E. Industrial Engineering, CGPA 8.4) with 1.8 years optimizing inbound retail replenishment, inventory placement, and freight mode selection using Power BI, SQL, MS Access, and Advanced Excel. Delivered 6% inbound freight cost reduction across 42 vendor lanes and improved seasonal reset in-stock rates by 3.4% through automated PLR packet reporting and optimal casepack analysis.
+
+**SKILLS**
+**Supply Chain & Operations:** Inbound Flow Optimization · Inventory Placement & Depth · Replenishment Planning · Forecasting & Demand Planning · Freight Mode Selection · Casepack Optimization · Seasonal Resets & PLR Packets · Supplier Ship-Point Analysis
+
+**Analytics & BI Tools:** Power BI (DAX, Data Modelling, KPI Dashboards) · SQL (Joins, CTEs, Aggregations) · MS Access · Advanced Excel (Pivot Tables, Power Query, Lookups) · Data Mining & Validation · Financial Trade-off Analysis
+
+**Collaboration & Reporting:** Merchandising Decision Tools · Cross-Functional Planning (DC Ops, Transportation) · Executive Analytical Briefs · Root Cause Analysis · Process Improvement
+
+**EXPERIENCE**
+**Supply Chain Analyst**  |  MetroMart Retail India  |  Bengaluru, On-site                                Jun 2024 – Present
+•  Analyzed inbound supplier-to-DC lanes using SQL, MS Access, and Power BI to evaluate freight mode, ship-point, and channel selection trade-offs, reducing inbound transportation cost by 6% across 42 high-volume vendor lanes.
+•  Executed optimal casepack and inventory-depth reviews ahead of seasonal builds and promotions via weekly PLR packets, cutting excess DC inventory by 11% while lifting store in-stock rate by 3.4%.
+
+**Junior Operations Analyst**  |  Kaveri Logistics Network  |  Bengaluru, On-site                            Jun 2023 – May 2024
+•  Extracted and reconciled daily shipment, lead-time, and DC receiving data in Excel (Power Query) and SQL to generate weekly exception reports supporting Senior Analysts and Transportation teams.
+•  Automated KPI dashboards tracking on-time-in-full (OTIF) delivery, handling cost per unit, and carrier dwell times across 5 regional warehouses, saving 8 hours of manual reporting weekly.
+
+**PROJECTS**
+**Inbound Freight Mode & Casepack Optimizer**  |  SQL · Power BI · Excel                                     Feb 2026
+•  Modeled 18,500+ SKU-lane records comparing LTL vs. FTL freight modes, handling costs, and store service expectations to identify 14 vendor programs benefiting from consolidated cross-dock routing.
+•  Delivered a 3-page Power BI trade-off dashboard quantifying carrying cost versus freight savings across 3 business categories for leadership sign-off.
+
+**Seasonal Reset & PLR Packet Automation**  |  MS Access · Power Query · Power BI                          Sep 2025
+•  Consolidated vendor lead times, promotional lift forecasts, and DC capacity tables in MS Access and Power Query to standardize seasonal entry/exit PLR packets across 1,200+ active SKUs.
+•  Cut packet preparation turnaround from 3 days to 6 hours while improving source-to-report reconciliation accuracy to 99.4%.
+
+**Safety Stock & Forecast Accuracy Tracker**  |  SQL · Excel                                                 Apr 2025
+•  Built SQL-backed MAPE and fill-rate tracking tables across 600+ replenishment items, flagging chronic over-forecasted SKUs driving $210K in tied-up working capital.
+
+**EDUCATION**
+**B.E. – Industrial Engineering & Management**  |  BMS College of Engineering  |  CGPA: 8.4   Jul 2019 – May 2023
+
+**CERTIFICATIONS**
+APICS CSCP Foundations · Microsoft Power BI Data Analyst Associate (PL-300) · SQL for Data Analysis (Coursera) · Supply Chain Analytics (MITx MicroMasters Audit)

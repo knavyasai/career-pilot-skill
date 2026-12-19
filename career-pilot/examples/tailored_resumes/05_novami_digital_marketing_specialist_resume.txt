@@ -1,0 +1,36 @@
+Manchester, United Kingdom  |  +44-7700-900214  |  oliver.seo@example.com  |  linkedin  |  portfolio
+
+**PROFESSIONAL SUMMARY**
+Digital Marketing Specialist (B.A. Marketing & Digital Media, First Class Honours) with 2.4 years driving B2B SaaS organic search, technical SEO, content roadmaps, and full-funnel CRO using GA4, Google Search Console, Ahrefs, SEMrush, and Google Ads. Grew non-brand organic traffic by 64% across 3 enterprise tech accounts and lowered blended CAC by 21% through landing-page A/B testing.
+
+**SKILLS**
+**SEO & Content Growth:** On-Page, Off-Page & Technical SEO · Keyword & Audience Intent Research · Topical Authority Clusters · Technical Audits (Site Speed, Structured Data, Crawlability) · B2B SaaS Copywriting · Organic Social Media
+
+**Analytics & Conversion:** Google Analytics 4 (GA4) · Google Search Console · Heatmapping (Hotjar/Microsoft Clarity) · CRO & A/B Testing · CTR, CAC & ROI Reporting · Monthly Executive Dashboards
+
+**Paid & SEO Tooling:** Ahrefs · SEMrush · Screaming Frog · Google Ads (Search, Display) · Meta Ads · Looker Studio · Excel / Google Sheets
+
+**EXPERIENCE**
+**Digital Marketing Specialist**  |  NorthBridge Digital Agency  |  Manchester, UK (On-site)          May 2024 – Present
+•  Executed multi-channel SEO and content roadmaps for 3 B2B SaaS clients using Ahrefs, SEMrush, and Screaming Frog technical audits, growing non-brand organic sessions by 64% and top-3 keyword rankings from 42 to 118.
+•  Analyzed conversion funnels in GA4, Google Search Console, and Hotjar to launch 14 landing-page A/B experiments with engineering and design, lifting demo-request conversion rate by 1.9 percentage points and trimming CAC by 21%.
+
+**Junior Growth Marketer**  |  PeakMetric Software  |  London, UK (Hybrid)                                Oct 2023 – Apr 2024
+•  Managed Google Ads Search and Meta retargeting campaigns (£18K/mo budget), optimizing ad copy, keyword match types, and landing pages to improve CTR by 27% and MQL-to-SQL efficiency by 16%.
+•  Produced transparent monthly ROI reports in Looker Studio connecting organic traffic, paid spend, and pipeline attribution for executive reviews.
+
+**PROJECTS**
+**B2B SaaS Topical Authority Cluster**  |  Ahrefs · Google Search Console · GA4                            Jan 2026
+•  Built a 28-article hub-and-spoke SEO cluster targeting high-intent workflow queries, resolving 47 crawl/schema errors and generating 19,000+ net-new organic visits within 4 months.
+
+**Landing Page CRO Experiment Log**  |  GA4 · Hotjar · Google Sheets                                       Oct 2025
+•  Synthesized scroll-depth heatmaps and form-abandonment data across 6 high-traffic product pages, shipping simplified CTAs and social-proof blocks that raised qualified lead submissions by 24%.
+
+**Multi-Channel Pipeline Attribution Sheet**  |  Looker Studio · Google Ads · GA4                         Jun 2025
+•  Unified organic, paid search, paid social, and referral metrics into a single monthly reporting view tracking CTR, CPL, CAC, and influenced pipeline ROI.
+
+**EDUCATION**
+**B.A. (Hons) – Marketing & Digital Media**  |  University of Manchester  |  First Class      Sep 2020 – Jun 2023
+
+**CERTIFICATIONS**
+Google Analytics 4 Certification · Google Ads Search Certification · Semrush SEO Toolkit Exam · HubSpot Content Marketing Certification

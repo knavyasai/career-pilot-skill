@@ -1,0 +1,154 @@
+[
+  {
+    "externalId": "puma-intern-strategy-insights",
+    "title": "Intern - Strategy & Insights (Marketing)",
+    "companyName": "PUMA Group",
+    "location": "On-site / Hybrid (unspecified)",
+    "employmentType": "internship",
+    "sourceProvider": "user-jd",
+    "skills": [
+      "Excel",
+      "Google Sheets",
+      "PowerPoint",
+      "Canva",
+      "Social Media Analytics",
+      "Campaign Reporting",
+      "Market Research",
+      "Trendspotting",
+      "Stakeholder Management"
+    ],
+    "description": "Marketing Intern working closely across social, PR, content, partnerships, and brand to identify insights, track performance, analyze sales and campaign data, and bring fresh marketing thinking. Duration: 3-6 months. Responsibilities: Marketing Analytics & Reporting (campaign metrics, sales data, reports, dashboards, presentations), Trendspotting & Research (emerging consumer/creator/digital trends, competitor campaigns), Cross-functional Coordination (timelines, approvals, trackers, calendars), Strategic Support (brainstorming, decks). Preferred: Background in Marketing, Media, Communications, Business, or Market Research; strong analytical and presentation skills; Excel/Google Sheets, PowerPoint/Canva; understanding of social media and digital marketing platforms."
+  },
+  {
+    "externalId": "lowes-supply-chain-analyst",
+    "title": "Analyst - Supply Chain",
+    "companyName": "Lowe's India",
+    "location": "Bengaluru, Karnataka, India",
+    "employmentType": "full_time",
+    "experienceHint": "1-2 years",
+    "sourceProvider": "user-jd",
+    "skills": [
+      "Power BI",
+      "SQL",
+      "MS Access",
+      "Excel",
+      "Data Mining",
+      "Inventory Management",
+      "Forecasting",
+      "Supply Chain Planning",
+      "Transportation"
+    ],
+    "description": "On-site office in Bengaluru. Aligned to one Business Area to improve inbound flow from suppliers to Lowe's distribution centers and stores based on analytics impacting channel selection, inventory placement, supplier ship-point optimization, freight mode selection, and freight ownership. Responsibilities: Collaborate with Supply Chain Planning, Network Optimization, Transportation and DC Ops teams; execute inventory depth and flow timing; support reset activity, seasonal builds, promotions via PLR packets; extract data, reporting and analysis for business insights; execute optimal casepack quantities. Minimum qualifications: 1+ years experience in Supply Chain Management; Bachelor's degree in Engineering, Supply Chain Management, Operations Research or related field. Primary skills: Power BI, SQL, MS Access, Excel, merchandising decision-making tools, forecasting, inventory management, excellent written communication and problem solving."
+  },
+  {
+    "externalId": "apple-aidp-data-ai-engineer",
+    "title": "Software Developer - AI & Data Platforms (AiDP)",
+    "companyName": "Apple",
+    "location": "Unspecified",
+    "employmentType": "full_time",
+    "experienceHint": "4+ years",
+    "sourceProvider": "user-jd",
+    "skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "Spark",
+      "Iceberg",
+      "Kafka",
+      "RAG",
+      "Vector Databases",
+      "LangChain",
+      "LlamaIndex",
+      "AI Agents",
+      "AWS",
+      "PyTorch",
+      "FastAPI",
+      "React"
+    ],
+    "description": "Apple IS&T AI & Data Platforms (AiDP) Enterprise Data Warehouse team dealing with petabytes of real-time, near real-time and batch pipelines and data-centric agentic solutions across Retail, Sales, Operations, Finance, AppleCare, Marketing and Internet Services. Minimum Qualifications: Bachelor's degree or equivalent, 4+ years in data engineering and applied AI/ML engineering; end-to-end pipelines (batch, near real-time, real-time) with Snowflake, Spark, Iceberg, SingleStore, Kafka, Cassandra, or HANA; Python (required), familiarity with Scala/Java, advanced SQL & dimensional data modeling; GenAI applications including RAG pipelines, embeddings, vector databases, semantic search; AI agents/agentic workflows (planning, memory, tool use, execution loops) using LangChain, LlamaIndex or similar. Preferred: multi-agent systems, AWS/GCP/Azure, PyTorch/TensorFlow, React/Streamlit/FastAPI, shipping POCs to production with governance, reliability, and observability."
+  },
+  {
+    "externalId": "raydar-apm-nyc",
+    "title": "Associate Product Manager",
+    "companyName": "Raydar (Fintech Client)",
+    "location": "New York, NY, United States",
+    "employmentType": "full_time",
+    "salaryText": "USD 115,000 to 120,000 per year",
+    "sourceProvider": "user-jd",
+    "skills": [
+      "Product Management",
+      "Requirements Definition",
+      "Excel",
+      "SQL",
+      "BI Tools",
+      "SaaS",
+      "API/Interface Specs",
+      "Data Analysis",
+      "Cross-functional Delivery"
+    ],
+    "description": "On-site 5 days a week (up to 10 work-from-home days per quarter). Base salary: USD 115,000 to 120,000 per year plus equity. Shape a software product roadmap by leading early research and requirements work, coordinating with external partners and engineering teams to clarify interface specs, data flows, dependencies and acceptance criteria, making feature-level scope decisions, and owning milestones through QA, release, and post-release adoption review. Requirements: Logical analytical problem-solver with solid numerical reasoning; demonstrated ownership of product initiatives from requirements through delivery; background in PM, solution design, data analysis, implementation, or advisory; STEM background; strong Excel and analytics skills, SQL, BI tools, or SaaS automation products. Bonus: startup experience."
+  },
+  {
+    "externalId": "novami-digital-marketing-specialist",
+    "title": "Digital Marketing Specialist",
+    "companyName": "Start-up.unfold (Novami)",
+    "location": "England, United Kingdom",
+    "employmentType": "full_time",
+    "experienceHint": "1+ years",
+    "sourceProvider": "linkedin-paste",
+    "skills": [
+      "SEO",
+      "Google Analytics 4",
+      "Google Search Console",
+      "Keyword Research",
+      "Content Marketing",
+      "CRO",
+      "Google Ads",
+      "Meta Ads",
+      "Ahrefs",
+      "SEMrush"
+    ],
+    "description": "On-site, full-time. Develop and execute data-driven digital growth strategies across organic search, performance advertising, and content marketing. Responsibilities: multi-channel campaigns; keyword, competitor, and audience intent research; on-page, off-page, technical SEO; content campaigns; organic social media; monitor CTR, CAC, conversion rates; analyze traffic with GA4, Search Console, heatmapping; CRO; monthly ROI reports; collaborate with engineering/design on landing page experiments and SEO audits. Required: 1+ years in digital marketing, SEO, or performance growth; SEO best practices; practical GA4 and Google Search Console; strong copywriting and analytics. Nice to have: Google Ads, Meta Ads, technical SEO audits, Ahrefs/SEMrush/Screaming Frog, CRO/A/B testing, B2B tech/SaaS marketing."
+  },
+  {
+    "externalId": "bupa-uk-health-services-manager",
+    "title": "Health Services Manager",
+    "companyName": "Bupa UK",
+    "location": "London Area, United Kingdom",
+    "employmentType": "full_time",
+    "salaryText": "£44,700 per year",
+    "sourceProvider": "linkedin-paste",
+    "skills": [
+      "People Management",
+      "Operations Management",
+      "Account Management",
+      "Stakeholder Management",
+      "Clinical Governance",
+      "Presentations",
+      "Customer Experience",
+      "Service Improvement"
+    ],
+    "description": "On-site full-time 40 hours/week, London corporate client site. Salary: £44,700 including benefits. Oversee day-to-day delivery of onsite healthcare services, lead and support colleagues, build strong relationships with corporate clients and senior stakeholders. Responsibilities: Client & Stakeholder Management, Presentations & Engagement (wellbeing initiatives), Operational & People Management (Bupa quality & clinical governance standards), Service Development, Customer Experience, Performance Management (satisfaction and health outcomes), Multidisciplinary Collaboration. Requirements: Experience in people management, operations, or account management; excellent communication/presentation skills with senior stakeholders; relationship-building; service improvement; team leadership; proactive commercial mindset. Advantageous: healthcare, occupational health, or corporate wellbeing experience."
+  },
+  {
+    "externalId": "nvidia-hr-operations-specialist",
+    "title": "HR Operations Specialist",
+    "companyName": "NVIDIA",
+    "location": "Unspecified",
+    "employmentType": "full_time",
+    "experienceHint": "3-5 years",
+    "sourceProvider": "user-jd",
+    "skills": [
+      "Workday",
+      "HRIS",
+      "Benefits Administration",
+      "Employee Relations",
+      "HR Metrics & Reporting",
+      "Policy Development",
+      "Legal Compliance",
+      "MS Office",
+      "Employee Life Cycle"
+    ],
+    "description": "Support HR organization across staffing, training & development, compensation & benefits, HR systems, databases, and indicators. Responsibilities: Employee Life Cycle including Employee Data Management & HRMS; develop/execute personnel procedures and policies; HR metrics, queries, standard reports; benefits, compensation, and employee performance programs; ensure legal compliance. Requirements: 3-5 years experience and Master's degree in HR, Business, or related field (or equivalent); HRIS data entry and auditing; extensive expertise in Benefits Administration; HR advisory on absence, health, conduct, capability, grievance, and organizational change; employee handbook/directory/org chart upkeep; advanced MS Office and HRIS systems (preferably Workday)."
+  }
+]
